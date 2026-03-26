@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "atlassian": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/atlassian-mcp-server"],
+      "env": {
+        "ATLASSIAN_SITE_URL": "${ATLASSIAN_SITE_URL}",
+        "ATLASSIAN_USER_EMAIL": "${ATLASSIAN_USER_EMAIL}",
+        "ATLASSIAN_API_TOKEN": "${ATLASSIAN_API_TOKEN}"
+      },
+      "description": "MCP server para Jira y Confluence - Gestiona tickets, documentacion y story mapping"
+    },
+    "figma": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/figma-mcp-server"],
+      "env": {
+        "FIGMA_PERSONAL_ACCESS_TOKEN": "${FIGMA_PERSONAL_ACCESS_TOKEN}",
+        "FIGMA_TEAM_ID": "${FIGMA_TEAM_ID}"
+      },
+      "description": "MCP server para Figma - Revisa disenos, prototipos y especificaciones de UI/UX"
+    }
+  }
+}
